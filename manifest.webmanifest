@@ -1,0 +1,10 @@
+{
+  "name": "같이 Gachi Care",
+  "short_name": "Gachi Care",
+  "description": "Korean-English phrasebook for medical appointments",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8f8",
+  "theme_color": "#0a6c74",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

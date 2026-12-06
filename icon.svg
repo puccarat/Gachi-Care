@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Gachi Care">
+  <rect width="128" height="128" rx="28" fill="#0a6c74"/>
+  <path d="M30 44h44a14 14 0 0 1 0 28H58l-14 14V72H30z" fill="#fff"/>
+  <path d="M60 70h38a12 12 0 0 1 0 24h-6v12l-14-12H60z" fill="#ffd166"/>
+</svg>
